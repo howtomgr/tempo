@@ -1,0 +1,62 @@
+{
+  "category": "tracing",
+  "created_date": "2025-09-15T22:48:59.274083",
+  "default_ports": [
+    80,
+    443,
+    3200,
+    9095
+  ],
+  "dependencies": [],
+  "description": "grafana-tempo is a free and open-source high-scale distributed tracing backend. Grafana Tempo provides cost-effective, high-scale distributed tracing storage, integrating seamlessly with Grafana for trace visualization, serving as an alternative to Jaeger or AWS X-Ray",
+  "difficulty_level": "intermediate",
+  "documentation_url": "https://howtomgr.github.io/tracing/tempo",
+  "estimated_setup_time": "15-30 minutes",
+  "features": [
+    "multi-os-support",
+    "comprehensive-documentation",
+    "security-hardening",
+    "performance-optimization",
+    "backup-restore-procedures",
+    "troubleshooting-guides"
+  ],
+  "guide_path": "/tracing/tempo",
+  "installation_methods": [
+    "native-packages",
+    "source-compilation"
+  ],
+  "last_updated": "2025-09-15T22:48:59.274106",
+  "license": "Open Source",
+  "maintenance_status": "active",
+  "name": "tempo",
+  "repository_url": "https://github.com/howtomgr/tempo",
+  "spec_version": "2.0",
+  "subcategory": "tracing",
+  "supported_os": [
+    "rhel",
+    "centos",
+    "rocky",
+    "almalinux",
+    "debian",
+    "ubuntu",
+    "arch",
+    "alpine",
+    "opensuse",
+    "sles",
+    "macos",
+    "freebsd",
+    "windows"
+  ],
+  "tags": [
+    "tracing",
+    "containerization",
+    "observability",
+    "data-storage",
+    "networking",
+    "security",
+    "data-protection"
+  ],
+  "title": "grafana-tempo Installation Guide",
+  "version": "1.0.0",
+  "website_url": "https://howtomgr.github.io/tracing/tempo"
+}
